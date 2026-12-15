@@ -7,17 +7,17 @@
 @font-face { font-family: 'Inter'; src: url('../fonts/inter-latin.woff2') format('woff2'); font-weight: 400 600; font-style: normal; font-display: swap; }
 
 :root {
-  --bg: #FAF8F4;
-  --bg-alt: #EFEAE2;
+  --bg: #FBF8F1;
+  --bg-alt: #F2E9DA;
   --surface: #FFFFFF;
-  --ink: #1C1F22;
-  --ink-soft: #53565A;
-  --ink-muted: #747678;
-  --primary: #231F1D;
-  --accent: #8C5E45;
-  --accent-soft: #F2E6DF;
-  --dark-bg: #1F1C1A;
-  --dark-accent: #D9B39B;
+  --ink: #261C14;
+  --ink-soft: #5B4C3E;
+  --ink-muted: #7D6D5E;
+  --primary: #2E2218;
+  --accent: #A67C37;
+  --accent-soft: #F4E9D2;
+  --dark-bg: #261C14;
+  --dark-accent: #D6B46C;
   --wa: #1B8755;
   --wa-hover: #146C43;
   --border: rgba(20, 30, 40, 0.11);
@@ -281,3 +281,5 @@ h2 { margin: 0 0 14px; font-family: var(--font-display); font-weight: 600; font-
 
 .aviso-previa { background: var(--dark-bg); color: rgba(255,255,255,0.92); font-size: 0.79rem; line-height: 1.4; padding: 8px 0; text-align: center; border-bottom: 1px solid rgba(255,255,255,0.1); }
 .aviso-previa strong { color: var(--dark-accent); font-weight: 600; }
+
+.marca__logo { width: 42px; height: 42px; border-radius: 50%; object-fit: cover; border: 1.5px solid var(--accent); flex-shrink: 0; }
